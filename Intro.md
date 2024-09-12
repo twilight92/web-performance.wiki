@@ -32,8 +32,16 @@
 <br><br>
 
 
-# 분석 틀
-- 크롬 Network 탭
-- 크롬 Performance 탭
-- 크롬 Audit 탭(Light house)
-- webpack-bundle-analyzer
+# 분석 툴
+- **크롬 Network 탭**
+<br>Network Resource들의 상세한 정보<br><img src="https://github.com/user-attachments/assets/ab8beb49-d464-49fb-8393-e02eec288cc5" width=500><br>
+- **크롬 Performance 탭**
+<br>페이지 동작할 때 실행되는 작업들을 스크린샷으로 보여줌<br><img src="https://github.com/user-attachments/assets/d6668930-721e-4559-af8b-5252458555ee" width=500><br>
+- **크롬 Audit 탭(Light house)**
+<br>서비스가 성능적으로 어느 정도 수준인지를 판단과 가이드라인 확인 가능<br><img src="https://github.com/user-attachments/assets/9c4fdd09-ad07-4a23-8785-577ef218f0da" width=500><br>
+- **webpack-bundle-analyzer**
+<br>webpack 라이브러리. 번들링된 파일들이 어떤 코드를 갖고있는지를 한 눈에 파악 가능<br><img src="https://github.com/user-attachments/assets/1759f7e9-2153-49ed-b92c-ce6cc294718d" width=500><br>
+
+
+
+
