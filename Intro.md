@@ -29,3 +29,11 @@
   * Bottleneck 코드 최적화
 
 브라우저는 서버와 어떻게 통신하는가/화면을 어떻게 그리는가 알아야한다.
+<br><br>
+
+
+# 분석 틀
+- 크롬 Network 탭
+- 크롬 Performance 탭
+- 크롬 Audit 탭(Light house)
+- webpack-bundle-analyzer
