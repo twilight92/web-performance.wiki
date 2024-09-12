@@ -1,1 +1,1 @@
-Welcome to the web-performance wiki!
+[강의 github repository](https://github.com/performance-lecture)
