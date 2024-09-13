@@ -38,5 +38,10 @@ image processing CDN<br>
 브런치는 이미지 cdn을 직접 구축해서 사용했지만 이미지 cdn 솔루션을 사용할 수 있다.
 <br><br>
 
-## ✔️ 해결 방법2 - 코드
-![image](https://github.com/user-attachments/assets/88419b1c-9af1-490d-a610-b47f5ca09400)
+## ✔️ 해결 방법2 - 실습
+![image](https://github.com/user-attachments/assets/88419b1c-9af1-490d-a610-b47f5ca09400)<br>
+![image](https://github.com/user-attachments/assets/f9838fac-3180-4bb3-b49e-9bc86abb25cc)<br>
+언스플래시에서 제공하는 이미지를 프로세싱하는 파라미터<br>
+→ 언스플래시가 이미지 cdn의 역할을 해준 것<br>
+[파라미터 참고](https://unsplash.com/documentation#supported-parameters)
+
