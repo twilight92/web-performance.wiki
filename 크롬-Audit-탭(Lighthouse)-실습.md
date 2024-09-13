@@ -1,4 +1,8 @@
+# Audit 탭(Lighthouse)
+### 이슈
+![image](https://github.com/user-attachments/assets/f9ea108e-07d0-4aeb-9cc7-ac2e28f8ec70)
 ![image](https://github.com/user-attachments/assets/b2947f29-2325-4796-846f-c8702361af4d)<br>
+
 ### 사이즈는 몇이 되어야할까?
 2배<br>
 화면에 표시되는 120 X 120으로 생각하기 쉽지만(틀린 것은 아니다)<br>
