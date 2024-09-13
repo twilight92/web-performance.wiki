@@ -48,5 +48,5 @@
 <br><br>
 
 ## 이미 잘 적용됨(Passed audits)
-![image](https://github.com/user-attachments/assets/c4a45cfd-279f-48c4-ba38-7bbce6967c51)
+![image](https://github.com/user-attachments/assets/c4a45cfd-279f-48c4-ba38-7bbce6967c51)<br>
 🟢 90–100
