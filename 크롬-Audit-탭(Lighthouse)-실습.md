@@ -3,15 +3,28 @@
 2배<br>
 화면에 표시되는 120 X 120으로 생각하기 쉽지만(틀린 것은 아니다)<br>
 요즘 많이 쓰는 레티나 디스플레이는 같은 공간에 더 많은 픽셀을 그릴 수 있기 때문에 너비 X 2배의 이미지를 사용하는 것이 적절하다.
+<br><br>
 
 ### CDN?
 Contents Delivery Network<br>
 물리적 거리의 한계를 극복하기 위해 사용자와 가까운 곳에 컨텐츠 서버를 두는 기술<br>
 <img src="https://github.com/user-attachments/assets/ae8b7c4f-23eb-49a8-b8f0-7d86c6e2eb4b" width=500>
+<br><br>
 
 ### Image CDN?
 image processing CDN<br>
-사이즈를 줄이거나 이미지 포맷을 변경하여 사용자에게 이미지 전달<br>
+원본 이미지를 가공해서(사이즈를 줄이거나 이미지 포맷을 변경) 사용자에게 이미지 전달<br>
 <img src="https://github.com/user-attachments/assets/a5dcade9-49ce-431c-9b19-338beeebb658" width=500>
+<img src="https://github.com/user-attachments/assets/b9e97f30-790c-480e-a6de-44f086c42beb" width=500>
 
+
+
+#### [브런치](https://brunch.co.kr/)에서 확인해보기
+<img src="https://github.com/user-attachments/assets/bef7b28e-8159-41d8-b41c-65f3f302229b" width=500>
+<img src="https://github.com/user-attachments/assets/e36a4723-a5b2-4be5-a0fb-ab60ef9a5d7f" width=500><br>
+
+**이미지 경로:**
+ //img1.daumcdn.net/thumb/C240x0.fjpg/?fname=http://t1.daumcdn.net/brunch/service/user/fLnu/image/9yHl7K4xsReR8CY0nNZZytrvfsk.JPG<br>
+**원본 이미지:**
+ https://t1.daumcdn.net/brunch/service/user/fLnu/image/9yHl7K4xsReR8CY0nNZZytrvfsk.JPG ※ 원래는 큰 사이즈의 이미지
 
