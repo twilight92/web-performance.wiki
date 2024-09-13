@@ -35,16 +35,16 @@
 
 ### 항목
 - 리소스 관점 ✅ 로딩 성능
-  - 🔺**Properly size images**<br>적절한 사이즈의 이미지를 사용하시오
-  - 🔺**Serve images in next-gen formats**<br>이미지의 포맷
-  - 🔺**Minify JavaScript**<br>자바스크립트 minify
+  - 🔺 **Properly size images**<br>적절한 사이즈의 이미지를 사용하시오
+  - 🔺 **Serve images in next-gen formats**<br>이미지의 포맷
+  - 🔺 **Minify JavaScript**<br>자바스크립트 minify
 - 실행 관점 ✅ 렌더링 성능
-  - 🟧**Serve static assets with an efficient cache policy**<br>캐시를 적용하시오
-  - ⚪**Minimizes main-thread work**<br>메인스레드의 일을 최소화하시오
-  - ⚪**JavaScript execution time**<br>JavaScript의 실행 시간
+  - 🟧 **Serve static assets with an efficient cache policy**<br>캐시를 적용하시오
+  - ⚪ **Minimizes main-thread work**<br>메인스레드의 일을 최소화하시오
+  - ⚪ **JavaScript execution time**<br>JavaScript의 실행 시간
 
 
-🔺 0–49점&nbsp;&nbsp; 🟧 50–89점&nbsp;&nbsp; ⚪ 문제는 아니지만 살펴볼 필요는 있다.
+🔺 0–49점&nbsp;&nbsp; 🟧 50–89점&nbsp;&nbsp; ⚪ 문제는 아니지만 살펴볼 필요는 있다
 <br><br>
 
 ## 이미 잘 적용됨(Passed audits)
