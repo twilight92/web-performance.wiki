@@ -27,4 +27,9 @@ image processing CDN<br>
  //img1.daumcdn.net/thumb/C240x0.fjpg/?fname=http://t1.daumcdn.net/brunch/service/user/fLnu/image/9yHl7K4xsReR8CY0nNZZytrvfsk.JPG<br>
 **원본 이미지:**
  https://t1.daumcdn.net/brunch/service/user/fLnu/image/9yHl7K4xsReR8CY0nNZZytrvfsk.JPG ※ 원래는 큰 사이즈의 이미지
+<br><br>
+
+### 이미지 cdn 솔루션
+[imgix](https://www.imgix.com/)<br>
+브런치는 이미지 cdn을 직접 구축해서 사용했지만 이미지 cdn 솔루션을 사용할 수 있다.
 
