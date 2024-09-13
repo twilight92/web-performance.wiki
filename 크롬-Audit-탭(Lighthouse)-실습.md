@@ -1,4 +1,4 @@
-# Audit 탭(Lighthouse)
+# Audit 탭 이슈
 ### 이슈
 ![image](https://github.com/user-attachments/assets/f9ea108e-07d0-4aeb-9cc7-ac2e28f8ec70)
 ![image](https://github.com/user-attachments/assets/b2947f29-2325-4796-846f-c8702361af4d)<br>
