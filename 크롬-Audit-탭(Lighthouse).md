@@ -31,3 +31,22 @@
 - **CLS**(Cumulative Layout Shift) ✅ 렌더링 성능
   - 누적 레이아웃 이동<br>페이지 로딩 중 예상하지 못한 레이아웃 이동이 발생하는 빈도와 그 크기를 측정한다.
   - CLS는 시각적 안정성을 평가하는 지표로, 예를 들어 사용자가 페이지를 스크롤할 때 버튼이나 이미지가 갑자기 이동하는 문제를 측정한다.<br>낮은 CLS는 사용자가 페이지를 더 쉽게 탐색할 수 있다는 것을 나타낸다.
+
+
+### 항목
+- 리소스 관점 ✅ 로딩 성능
+  - 🔺**Properly size images**<br>적절한 사이즈의 이미지를 사용하시오
+  - 🔺**Serve images in next-gen formats**<br>이미지의 포맷
+  - 🔺**Minify JavaScript**<br>자바스크립트 minify
+- 실행 관점 ✅ 렌더링 성능
+  - 🟧**Serve static assets with an efficient cache policy**<br>캐시를 적용하시오
+  - ⚪**Minimizes main-thread work**<br>메인스레드의 일을 최소화하시오
+  - ⚪**JavaScript execution time**<br>JavaScript의 실행 시간
+
+
+🔺 0–49점&nbsp;&nbsp; 🟧 50–89점&nbsp;&nbsp; ⚪ 문제는 아니지만 살펴볼 필요는 있다.
+<br><br>
+
+## 이미 잘 적용됨(Passed audits)
+![image](https://github.com/user-attachments/assets/c4a45cfd-279f-48c4-ba38-7bbce6967c51)
+🟢 90–100
