@@ -47,6 +47,6 @@
 🔺 0–49점&nbsp;&nbsp; 🟧 50–89점&nbsp;&nbsp; ⚪ 문제는 아니지만 살펴볼 필요는 있다
 <br><br>
 
-## 이미 잘 적용됨(Passed audits)
+### 이미 잘 적용됨(Passed audits)
 ![image](https://github.com/user-attachments/assets/c4a45cfd-279f-48c4-ba38-7bbce6967c51)<br>
 🟢 90–100
